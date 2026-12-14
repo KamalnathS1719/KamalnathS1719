@@ -14,3 +14,5 @@ Works on the web, Windows and Android. Try it free for 3 days.
 **What I work with:** JavaScript · HTML & CSS · TypeScript · PostgreSQL · Supabase · Netlify
 
 📫 ssltechnology.info@gmail.com
+
+**Find me:** [DEV](https://dev.to/kamalnath_s) · [Product Hunt](https://www.producthunt.com/@kamalnaths1719) · [Kaggle](https://www.kaggle.com/skamalnath) · [Zindi](https://zindi.world/users/Kamalnath_S) · [Behance](https://www.behance.net/kamalnath10) · [Dribbble](https://dribbble.com/kamalnath-s) · [Awwwards](https://www.awwwards.com/kamalnath-s/)
